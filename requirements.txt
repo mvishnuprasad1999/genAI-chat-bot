@@ -1,0 +1,13 @@
+langchain
+langchain-community
+python-dotenv
+bs4
+ipykernel
+ollama-python
+arxiv
+chromadb
+langchain-groq
+langchain_chroma
+pandas
+huggingface_hub
+langchain_ollama
